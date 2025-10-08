@@ -1,0 +1,11 @@
+server:
+  port: ${COLLAB_SERVICE_PORT:9093}
+
+spring:
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb+srv://parth9906:Parth9906@parthsachan.h5piq9c.mongodb.net/?retryWrites=true&w=majority&appName=ParthSachan}
+      database: ${MONGODB_DB:collaboration_service}
+
+jwt:
+  secret: ${JWT_SECRET:VGhpcyBpcyBhIHZlcnkgc2VjdXJlIGFuZCB2YWxpZCBCYXNlNjQga2V5Lg==}
